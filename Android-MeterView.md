@@ -44,5 +44,6 @@ Simple implementation of how to use the View are:
 
 ![](https://f.cloud.github.com/assets/2022520/2366039/e7dfaff6-a6ec-11e3-9f6f-09efef8cf325.png)
 
-(_Sorry for the image size BTW_)
 More needs to be added and the code is not perfect. Improvements are greatly encouraged. Use the code as you please for I can't guaranten future or maintaian it myself.
+
+(_Sorry for the image size BTW_)
